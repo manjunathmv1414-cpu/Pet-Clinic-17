@@ -1,0 +1,6 @@
+{
+  "name": "Alder & Grove Veterinary Hospital",
+  "description": "Modern veterinary hospital and pet healthcare centre offering preventive wellness, advanced diagnostics, soft-tissue surgery, dental care, and compassionate pet support.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
